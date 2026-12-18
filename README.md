@@ -11,7 +11,7 @@ One page and one PDF, for recruiters. Lives at https://louis.maplecalcs.org.
 - Facts follow Louis's LinkedIn profile (titles, dates, employment type). Change LinkedIn and this page together.
 - This page is separate from the company site (blancautomata.com) on purpose: no "hire my company" pitch here, and no CV there.
 - `<meta name="robots" content="noindex">` keeps the page out of search engines while it is a draft. Remove that line once the CV is in use.
-- No email address is on the page yet. Add a personal one, not the company one.
+- The contact email is blanc@blancautomata.com, by Louis's choice: it is also his business address.
 
 ## History
 
