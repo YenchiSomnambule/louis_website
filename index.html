@@ -1,569 +1,198 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-lang="zh">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Louis Blanc — 流程自動化 · AI Agent · AI 商業落地</title>
-  <meta name="description" content="Louis Blanc (Yenchi) — 流程與數據自動化、AI Agent 建置、AI 商業落地顧問。Process & data automation, AI agent deployment and AI business integration for SMBs.">
-  <meta property="og:title" content="Louis Blanc — 流程自動化 · AI Agent · AI 商業落地">
-  <meta property="og:description" content="把重複的流程交給系統，把 AI 真正放進你的業務裡。">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/Official_Profile_2.jpg">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Louis (Yenchi) Blanc · Digital Solutions Lead · Calgary, AB</title>
+  <meta name="description" content="Louis (Yenchi) Blanc: Digital Solutions Lead working in Dynamics 365 CRM, Power Platform and AI automation. Based in Calgary, AB.">
+  <!-- Draft: kept out of search engines until Louis starts using this page. Remove this line to let Google list it. -->
+  <meta name="robots" content="noindex">
+  <style>
+    :root{
+      --ink:#16181d; --muted:#5b6270; --line:#e3e6eb; --accent:#0b5cad; --bg:#f4f5f7; --paper:#fff;
+      --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    h1,h2,h3,p,ul{margin:0}
+    ul{padding:0;list-style:none}
+
+    .page{max-width:860px;margin:32px auto;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:44px 52px 48px}
+    header{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:flex-start;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+    h1{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+    .role{font-size:17px;font-weight:600;color:var(--accent);margin-top:6px}
+    .meta{font-size:14px;color:var(--muted);line-height:1.6;margin-top:10px}
+    .meta strong{color:var(--ink);font-weight:600}
+    .btn{display:inline-block;margin-top:6px;white-space:nowrap;padding:7px 16px;border-radius:980px;background:var(--accent);color:#fff;font-size:14px;font-weight:600}
+    .btn:hover{text-decoration:none;filter:brightness(1.08)}
+
+    .summary{font-size:16px;line-height:1.55;margin-top:22px}
+    .seeking{margin-top:10px;font-size:14px;color:var(--muted)}
+    .seeking strong{color:var(--ink)}
+
+    section{margin-top:30px}
+    h2{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-bottom:8px;border-bottom:1px solid var(--line)}
+
+    .job{margin-top:18px}
+    .job li{break-inside:avoid}
+    h2,.job-head,.kind{break-after:avoid}
+    .job-head{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;align-items:baseline}
+    h3{font-size:17px;font-weight:650;line-height:1.3}
+    .org{font-weight:400;color:var(--muted)}
+    .when{font-size:14px;color:var(--muted);white-space:nowrap}
+    .kind{font-size:13px;color:var(--muted);margin-top:2px}
+    .job ul{margin-top:8px}
+    .job li{position:relative;padding-left:16px;margin-top:5px;font-size:14.5px;line-height:1.5}
+    .job li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 36px;margin-top:14px}
+    .item{font-size:14.5px;line-height:1.45;padding:6px 0;break-inside:avoid}
+    .item b{display:block;font-weight:600}
+    .item span{color:var(--muted);font-size:13.5px}
+
+    .skills{margin-top:12px}
+    .skills li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+    .skills li:last-child{border-bottom:0}
+    .skills b{font-weight:600}
+
+    footer{max-width:860px;margin:0 auto 40px;padding:0 8px;font-size:12px;color:var(--muted);text-align:center}
+
+    @media (max-width:700px){
+      .page{margin:0;border:0;border-radius:0;padding:28px 20px 36px}
+      .grid{grid-template-columns:1fr}
+      .skills li{grid-template-columns:1fr;gap:2px}
+      h1{font-size:28px}
+    }
+    @page{size:Letter;margin:12mm 14mm}
+    @media print{
+      body{background:#fff;font-size:10pt;line-height:1.4}
+      header{padding-bottom:10pt}
+      .meta{font-size:9.4pt;line-height:1.5;margin-top:5pt}
+      .page{max-width:none;margin:0;border:0;border-radius:0;padding:0}
+      .btn,footer{display:none}
+      h1{font-size:23pt}
+      .role{font-size:12pt}
+      .summary{font-size:10.8pt;margin-top:12pt}
+      section{margin-top:13pt}
+      .job{margin-top:10pt}
+      .job li,.item,.skills li{font-size:9.7pt}
+      .item span,.kind{font-size:9pt}
+      .grid{margin-top:6pt;gap:0 30pt}
+      .job li{margin-top:2.5pt}
+      .skills li{padding:3.5pt 0}
+      .item{padding:3pt 0}
+      a{color:var(--ink)}
+    }
+  </style>
 </head>
 <body>
+<main class="page">
 
-<!-- ───────── Global nav ───────── -->
-<nav class="globalnav" id="globalnav" aria-label="Global">
-  <div class="globalnav-content">
-    <a href="#top" class="globalnav-brand" aria-label="Louis Blanc — Home">
-      <svg class="brand-mark" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="currentColor"/></svg>
-      <span>Louis Blanc</span>
-    </a>
-    <button class="globalnav-menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="globalnavList" aria-label="Menu">
-      <span></span><span></span>
-    </button>
-    <ul class="globalnav-list" id="globalnavList">
-      <li><a href="#about"><span lang="zh">關於</span><span lang="en">About</span></a></li>
-      <li><a href="#services"><span lang="zh">服務</span><span lang="en">Services</span></a></li>
-      <li><a href="#results"><span lang="zh">成果</span><span lang="en">Results</span></a></li>
-      <li><a href="#process"><span lang="zh">合作流程</span><span lang="en">How it works</span></a></li>
-      <li><a href="#stack"><span lang="zh">技術</span><span lang="en">Stack</span></a></li>
-      <li><a href="#experience"><span lang="zh">經歷</span><span lang="en">Experience</span></a></li>
-      <li><a href="#contact"><span lang="zh">聯絡</span><span lang="en">Contact</span></a></li>
-      <li class="globalnav-lang">
-        <button type="button" class="lang-btn" data-set-lang="zh" aria-label="切換為繁體中文">繁中</button>
-        <span class="lang-sep" aria-hidden="true">|</span>
-        <button type="button" class="lang-btn" data-set-lang="en" aria-label="Switch to English">EN</button>
-      </li>
+  <header>
+    <div>
+      <h1>Louis (Yenchi) Blanc</h1>
+      <p class="role">Digital Solutions Lead · Dynamics 365, Power Platform &amp; AI automation</p>
+      <p class="meta"><strong>Calgary, AB</strong> · English / Mandarin · <a href="https://www.linkedin.com/in/louis-blanc-99aab8381/">linkedin.com/in/louis-blanc-99aab8381</a> · <a href="https://github.com/YenchiSomnambule">github.com/YenchiSomnambule</a></p>
+    </div>
+    <a class="btn" href="Louis-Blanc-Resume.pdf" download>Download résumé (PDF)</a>
+  </header>
+
+  <p class="summary">I turn manual business processes into systems that run themselves. Since 2025 I have owned Dynamics 365 CRM, Microsoft 365 and automation for an 80-person manufacturer. Before that I founded a cross-border advisory, where I built algorithmic trading systems in Python from market data to order execution. I hold a postgraduate diploma in Artificial Intelligence and work in English and Mandarin.</p>
+  <p class="seeking"><strong>Looking for:</strong> a full-time role in Calgary in business systems, CRM and Power Platform, automation or AI implementation.</p>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Digital Solutions Lead <span class="org">· Freedom Concepts Inc.</span></h3>
+        <span class="when">May 2025 – Present</span>
+      </div>
+      <p class="kind">Permanent, full-time · Manufacturer of adaptive mobility equipment, about 80 staff</p>
+      <ul>
+        <li>Administer Dynamics 365 CRM end to end: dashboards, custom views, workflows, Dataverse storage, security roles and entity customization.</li>
+        <li>Rebuilt the Power Automate flows behind the CRM, cutting Dataverse requests by more than 80,000 a day with no data loss. Flows stopped failing or being throttled, the CRM ran faster, and the company avoided buying extra capacity.</li>
+        <li>Build and maintain automations in Power Automate, Zapier and Brevo that reduce manual work and improve data accuracy.</li>
+        <li>Lead digital transformation projects with external partners (Stoneridge, IMAGINiT), including Autodesk Vault upgrades, GP integrations and cloud migrations.</li>
+        <li>Clean and unify CRM and marketing data across Dynamics, Mailchimp and Brevo for accurate segmentation and reporting.</li>
+        <li>Develop analytics dashboards and operational reports in Power BI and CRM charts.</li>
+        <li>Run core IT operations: Windows 10 to 11 upgrade readiness, hardware and software configuration, licensing, access control and user support.</li>
+        <li>Train staff, write documentation and support adoption of new tools and automation.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Founder &amp; Quant Automation Developer <span class="org">· Grand River</span></h3>
+        <span class="when">Jul 2020 – Dec 2023</span>
+      </div>
+      <p class="kind">Full-time · Taiwan, hybrid · Cross-border advisory helping investors in China and Taiwan access U.S. capital markets</p>
+      <ul>
+        <li>Designed and deployed algorithmic auto-trading systems that executed client-defined strategies in U.S. equities.</li>
+        <li>Built custom strategies to each client's mandate, covering risk limits, position sizing and entry and exit logic.</li>
+        <li>Translated non-technical client objectives into testable rule sets, then backtested and tuned them before live deployment.</li>
+        <li>Owned the pipeline end to end in Python: market data ingestion, signal generation, order execution and performance reporting.</li>
+        <li>Worked bilingually, bridging Mandarin-speaking clients with English-language U.S. brokerage and compliance documentation.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <h3>Supply Chain Coordinator <span class="org">· Zhuimei Outdoor Sports</span></h3>
+        <span class="when">Jun 2017 – Jun 2018</span>
+      </div>
+      <p class="kind">Co-op · Beijing, hybrid</p>
+      <ul>
+        <li>Coordinated cross-border sourcing between Chinese operations and sporting goods manufacturers in Europe and North America.</li>
+        <li>Managed supplier communication in English and Mandarin: quotes, samples, pricing and order terms, plus order tracking and import logistics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="item"><b>Foyer · Chrome extension</b><span>Published on the Chrome Web Store. A new-tab home screen with a site grid, folders and search. No accounts, no tracking.</span></div>
+      <div class="item"><b>Radar · task management web app (beta)</b><span>Plots tasks by urgency and importance, with a focus timer and Google Calendar sync. Plain HTML, CSS and JavaScript.</span></div>
+      <div class="item"><b>Contract approval workflow</b><span>SharePoint and Power Automate demo build: upload, manager approval, automatic filing and notification.</span></div>
+      <div class="item"><b>Form to CRM automations</b><span>Make and Zapier demo builds: web form to HubSpot contact with an instant confirmation email.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li><b>Microsoft</b><span>Dynamics 365 CRM, Dataverse, Power Automate, Power Apps, Copilot Studio, AI Builder, SharePoint, Microsoft 365 administration, Power BI</span></li>
+      <li><b>Automation &amp; integration</b><span>Zapier, Make, n8n, Brevo, Mailchimp, HubSpot</span></li>
+      <li><b>AI</b><span>LLM integration, agent design, business process automation, machine learning, natural language processing</span></li>
+      <li><b>Programming &amp; data</b><span>Python (Pandas, NumPy, scikit-learn), backtesting, data pipelines, financial modeling</span></li>
+      <li><b>Languages</b><span>English and Mandarin, fully bilingual</span></li>
     </ul>
-  </div>
-</nav>
+  </section>
 
-<!-- ───────── Ribbon ───────── -->
-<div class="ribbon" role="note">
-  <div class="ribbon-content">
-    <span lang="zh">2026 Q4 尚有接案檔期。流程自動化、AI Agent 導入、AI 商業落地。</span>
-    <span lang="en">Now booking for Q4 2026. Automation, AI agents and AI business integration.</span>
-    <a href="#contact" class="ribbon-link"><span lang="zh">預約 30 分鐘免費諮詢</span><span lang="en">Book a free 30‑min call</span></a>
-  </div>
-</div>
-
-<main id="top">
-
-<!-- ───────── Hero ───────── -->
-<section class="hero hero-flow" id="hero">
-  <div class="flow-wrap">
-    <svg class="flow" viewBox="0 0 960 300" role="img"
-         aria-label="A workflow map: forms, email and CRM records flow into an automation step, are validated or read by an AI agent, then written to the ERP and surfaced on a dashboard.">
-
-      <!-- invisible journeys the task tokens travel along -->
-      <defs>
-        <path id="j1" d="M140,62 C210,62 230,140 300,140 L460,140 C510,140 530,90 580,90 L720,90 L820,90"/>
-        <path id="j2" d="M140,140 L300,140 L460,140 C510,140 530,190 580,190 L720,190 L820,190"/>
-        <path id="j3" d="M140,218 C210,218 230,140 300,140 L460,140 C510,140 530,90 580,90 L720,90 L820,90"/>
-      </defs>
-
-      <!-- edges, drawn in sequence -->
-      <g class="edges" fill="none">
-        <path class="edge e1" pathLength="100" d="M140,62 C210,62 230,140 300,140"/>
-        <path class="edge e1" pathLength="100" d="M140,140 L300,140"/>
-        <path class="edge e1" pathLength="100" d="M140,218 C210,218 230,140 300,140"/>
-        <path class="edge e2" pathLength="100" d="M460,140 C510,140 530,90 580,90"/>
-        <path class="edge e2" pathLength="100" d="M460,140 C510,140 530,190 580,190"/>
-        <path class="edge e3" pathLength="100" d="M720,90 L820,90"/>
-        <path class="edge e3" pathLength="100" d="M720,190 L820,190"/>
-      </g>
-
-      <!-- stage 1: inputs -->
-      <g class="node s1">
-        <rect x="20" y="40" width="120" height="44" rx="12"/>
-        <text class="n-label" x="80" y="62" lang="zh">表單送出</text><text class="n-label" x="80" y="62" lang="en">Form filed</text>
-      </g>
-      <g class="node s1">
-        <rect x="20" y="118" width="120" height="44" rx="12"/>
-        <text class="n-label" x="80" y="140" lang="zh">收到 Email</text><text class="n-label" x="80" y="140" lang="en">Email in</text>
-      </g>
-      <g class="node s1">
-        <rect x="20" y="196" width="120" height="44" rx="12"/>
-        <text class="n-label" x="80" y="218" lang="zh">CRM 更新</text><text class="n-label" x="80" y="218" lang="en">CRM update</text>
-      </g>
-
-      <!-- stage 2: the automation -->
-      <g class="node hub s2">
-        <rect x="300" y="108" width="160" height="64" rx="16"/>
-        <text class="n-label" x="380" y="133" lang="zh">自動化流程</text><text class="n-label" x="380" y="133" lang="en">Automation</text>
-        <text class="n-sub" x="380" y="154" lang="zh">Power Automate · Python</text><text class="n-sub" x="380" y="154" lang="en">Power Automate · Python</text>
-      </g>
-
-      <!-- stage 3: branches -->
-      <g class="node s3">
-        <rect x="580" y="68" width="140" height="44" rx="12"/>
-        <text class="n-label" x="650" y="90" lang="zh">規則驗證</text><text class="n-label" x="650" y="90" lang="en">Rules check</text>
-      </g>
-      <g class="node s3">
-        <rect x="580" y="168" width="140" height="44" rx="12"/>
-        <text class="n-label" x="650" y="190" lang="zh">AI 判讀</text><text class="n-label" x="650" y="190" lang="en">AI reads it</text>
-      </g>
-
-      <!-- stage 4: outputs -->
-      <g class="node out s4">
-        <rect x="820" y="68" width="120" height="44" rx="12"/>
-        <text class="n-label" x="880" y="90" lang="zh">寫入 ERP</text><text class="n-label" x="880" y="90" lang="en">Into ERP</text>
-      </g>
-      <g class="node out s4">
-        <rect x="820" y="168" width="120" height="44" rx="12"/>
-        <text class="n-label" x="880" y="190" lang="zh">儀表板</text><text class="n-label" x="880" y="190" lang="en">Dashboard</text>
-      </g>
-
-      <!-- column captions -->
-      <text class="n-cap" x="80" y="275" lang="zh">INPUT</text><text class="n-cap" x="80" y="275" lang="en">INPUT</text>
-      <text class="n-cap" x="880" y="275" lang="zh">OUTPUT</text><text class="n-cap" x="880" y="275" lang="en">OUTPUT</text>
-
-      <!-- tasks streaming through -->
-      <g class="tokens">
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="2.4s"/><animateMotion dur="4.4s" begin="2.4s" repeatCount="indefinite"><mpath href="#j1"/></animateMotion></circle>
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="3.9s"/><animateMotion dur="4.4s" begin="3.9s" repeatCount="indefinite"><mpath href="#j1"/></animateMotion></circle>
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="2.9s"/><animateMotion dur="4.4s" begin="2.9s" repeatCount="indefinite"><mpath href="#j2"/></animateMotion></circle>
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="4.6s"/><animateMotion dur="4.4s" begin="4.6s" repeatCount="indefinite"><mpath href="#j2"/></animateMotion></circle>
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="3.4s"/><animateMotion dur="4.4s" begin="3.4s" repeatCount="indefinite"><mpath href="#j3"/></animateMotion></circle>
-        <circle class="tok" r="5" opacity="0"><set attributeName="opacity" to="1" begin="5.3s"/><animateMotion dur="4.4s" begin="5.3s" repeatCount="indefinite"><mpath href="#j3"/></animateMotion></circle>
-      </g>
-    </svg>
-  </div>
-
-  <div class="hero-copy">
-    <h1 class="headline-super">
-      <span lang="zh">讓流程自己跑。</span>
-      <span lang="en">Let the work run itself.</span>
-    </h1>
-    <p class="subhead subhead-dark">
-      <span lang="zh">流程與數據自動化、AI Agent 建置、AI 商業落地。</span>
-      <span lang="en">Process &amp; data automation, AI agents, and AI that actually ships.</span>
-    </p>
-    <div class="cta-row cta-hero">
-      <a href="#contact" class="button"><span lang="zh">預約 30 分鐘諮詢</span><span lang="en">Book a 30‑min call</span></a>
+  <section>
+    <h2>Education</h2>
+    <div class="grid">
+      <div class="item"><b>Postgraduate Diploma, Artificial Intelligence</b><span>The University of Winnipeg · Jan 2024 – Jan 2025</span></div>
+      <div class="item"><b>Bachelor's degree, Finance</b><span>Michigan State University, Eli Broad College of Business · Aug 2015 – Dec 2019</span></div>
+      <div class="item"><b>Bachelor's degree, Information Technology</b><span>Michigan State University · Sep 2017 – Dec 2018</span></div>
     </div>
-    <div class="cta-row">
-      <a href="#services" class="link-cta"><span lang="zh">看服務內容</span><span lang="en">See services</span></a>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <div class="grid">
+      <div class="item"><b>Snowflake Warehousing Certificate</b><span>Snowflake · Aug 2024</span></div>
+      <div class="item"><b>IBM Data Science Professional Certificate</b><span>IBM · Oct 2023</span></div>
+      <div class="item"><b>Google Cybersecurity Certificate</b><span>Google · Jul 2023</span></div>
+      <div class="item"><b>Bloomberg Terminal Certificate</b><span>Bloomberg · Mar 2018</span></div>
     </div>
-  </div>
-</section>
-
-<!-- ───────── About ───────── -->
-<section class="about-section" id="about">
-  <div class="about-inner">
-    <img class="about-photo" src="assets/img/Official_Profile_2.jpg" alt="Louis Blanc (Yenchi)" loading="lazy">
-    <div class="about-copy">
-      <h2 class="section-title"><span lang="zh">關於我</span><span lang="en">About</span></h2>
-      <p class="about-lead"><span lang="zh">我是 Louis Blanc（Yenchi）。財務與資訊科技出身，後來專攻人工智慧。過去六年在金融、製造與 AI 公司之間，做的事情只有一件：把人手工做的流程變成系統自己跑，然後用數據證明它有效。</span><span lang="en">I'm Louis Blanc (Yenchi). Finance and IT by training, AI by specialisation. For six years across finance, manufacturing and AI companies I've done one thing: turn manual processes into systems that run themselves, then prove it with data.</span></p>
-      <div class="about-cols">
-        <div>
-          <h4><span lang="zh">學歷</span><span lang="en">Education</span></h4>
-          <ul>
-            <li><img src="assets/img/UoW_logo.png" alt="" loading="lazy">Post‑Degree in Artificial Intelligence, University of Winnipeg</li>
-            <li><img src="assets/img/msu_logo2.png" alt="" loading="lazy">B.A. Information Technology, Michigan State University</li>
-            <li><img src="assets/img/msu_logo2.png" alt="" loading="lazy">B.A. Finance, Michigan State University</li>
-          </ul>
-        </div>
-        <div>
-          <h4><span lang="zh">證照</span><span lang="en">Certifications</span></h4>
-          <ul>
-            <li><img src="assets/img/ibm_logo.png" alt="" loading="lazy">IBM Data Science Professional Certificate</li>
-            <li><img src="assets/img/snowflake_logo.png" alt="" loading="lazy">Snowflake Warehousing Certificate</li>
-            <li><img src="assets/img/google_logo.png" alt="" loading="lazy">Google Cybersecurity Certificate</li>
-            <li><img src="assets/img/bloomberg_logo.png" alt="" loading="lazy">Bloomberg Terminal Certificate</li>
-          </ul>
-        </div>
-      </div>
-      <p class="about-langs"><span lang="zh">語言：中文、英文</span><span lang="en">Languages: Mandarin, English</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── Featured result (light hero) ───────── -->
-<section class="hero hero-light" id="featured">
-  <div class="hero-copy">
-    <p class="eyebrow-small"><span lang="zh">案例精選</span><span lang="en">Featured result</span></p>
-    <h2 class="headline-hero">
-      <span lang="zh">每天 80,000 次請求，<br class="br-desktop">一次消失。</span>
-      <span lang="en">80,000 requests a day.<br>Gone.</span>
-    </h2>
-    <p class="subhead subhead-dark">
-      <span lang="zh">在 Freedom Concepts 整併 Power Automate 邏輯並加入內部過濾，Dataverse 每日請求量減少超過 80,000 次，零資料遺失。</span>
-      <span lang="en">At Freedom Concepts I consolidated Power Automate logic and added internal filtering.<br class="br-desktop">Dataverse request volume dropped by over 80,000 per day, with zero data loss.</span>
-    </p>
-    <div class="cta-row">
-      <a href="#results" class="link-cta"><span lang="zh">更多成果</span><span lang="en">More results</span></a>
-      <a href="#process" class="link-cta"><span lang="zh">怎麼合作</span><span lang="en">How we'd work</span></a>
-    </div>
-  </div>
-  <div class="stat-strip" aria-hidden="true">
-    <div class="stat-bar">
-      <div class="bar bar-before"><span>Before</span></div>
-      <div class="bar bar-after"><span>After</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── Services tiles ───────── -->
-<section class="tiles" id="services">
-  <h2 class="visually-hidden">Services</h2>
-
-  <article class="tile tile-light">
-    <div class="tile-copy">
-      <h3 class="tile-headline"><span lang="zh">流程與數據自動化</span><span lang="en">Process &amp; Data Automation</span></h3>
-      <p class="tile-sub">
-        <span lang="zh">把每天重複的表單、報表、系統同步交給機器。</span>
-        <span lang="en">Hand the daily forms, reports and system syncs to a machine.</span>
-      </p>
-      <div class="cta-row">
-        <a href="#contact" class="link-cta"><span lang="zh">討論需求</span><span lang="en">Discuss</span></a>
-      </div>
-    </div>
-    <div class="tile-art tile-art-flow" aria-hidden="true">
-      <div class="flow-row">
-        <div class="node">CRM</div><div class="edge"></div><div class="node node-accent">Automate</div><div class="edge"></div><div class="node">ERP</div>
-      </div>
-      <div class="edge edge-down"></div>
-      <div class="node node-wide">Power BI · Tableau</div>
-    </div>
-    <ul class="tile-bullets">
-      <li><span lang="zh">Power Automate / n8n / Make / Zapier 工作流</span><span lang="en">Power Automate / n8n / Make / Zapier workflows</span></li>
-      <li><span lang="zh">Python ETL、Airflow 排程、Kafka 事件管線</span><span lang="en">Python ETL, Airflow scheduling, Kafka event pipelines</span></li>
-      <li><span lang="zh">CRM / ERP / SharePoint / Dynamics 365 串接</span><span lang="en">CRM / ERP / SharePoint / Dynamics 365 integration</span></li>
-    </ul>
-  </article>
-
-  <article class="tile tile-dark">
-    <div class="tile-copy">
-      <h3 class="tile-headline"><span lang="zh">AI Agent 建置</span><span lang="en">AI Agent Setup</span></h3>
-      <p class="tile-sub">
-        <span lang="zh">不只是聊天機器人。能讀資料、會用工具、有人審核的 Agent。</span>
-        <span lang="en">Not a chatbot. Agents that read your data, use your tools, and stay supervised.</span>
-      </p>
-      <div class="cta-row">
-        <a href="#contact" class="link-cta"><span lang="zh">討論需求</span><span lang="en">Discuss</span></a>
-      </div>
-    </div>
-    <div class="tile-art tile-art-loop">
-      <svg class="loop" viewBox="0 0 800 190" role="img"
-           aria-label="How an agent runs: a question comes in, the agent reads your data and calls your systems, a human approves the steps you choose, then it answers and logs what it did.">
-        <g class="edges" fill="none">
-          <path class="l-edge" d="M156,95 L216,95"/>
-          <path class="l-edge" d="M464,95 L524,95"/>
-          <path class="l-edge" d="M676,95 L736,95"/>
-        </g>
-
-        <g class="l-node">
-          <rect x="16" y="71" width="140" height="48" rx="12"/>
-          <text class="l-label" x="86" y="95" lang="zh">問題進來</text><text class="l-label" x="86" y="95" lang="en">A question</text>
-        </g>
-
-        <g class="l-node l-core">
-          <rect x="216" y="34" width="248" height="122" rx="18"/>
-          <text class="l-title" x="340" y="60" lang="zh">Agent</text><text class="l-title" x="340" y="60" lang="en">Agent</text>
-          <rect class="l-chip" x="238" y="80" width="204" height="30" rx="9"/>
-          <text class="l-chip-t" x="340" y="95" lang="zh">讀取你的資料</text><text class="l-chip-t" x="340" y="95" lang="en">Reads your data</text>
-          <rect class="l-chip" x="238" y="116" width="204" height="30" rx="9"/>
-          <text class="l-chip-t" x="340" y="131" lang="zh">呼叫你的系統</text><text class="l-chip-t" x="340" y="131" lang="en">Calls your systems</text>
-        </g>
-
-        <g class="l-node l-gate">
-          <rect x="524" y="71" width="152" height="48" rx="12"/>
-          <text class="l-label" x="600" y="95" lang="zh">人工審核</text><text class="l-label" x="600" y="95" lang="en">You approve</text>
-        </g>
-
-        <g class="l-node">
-          <rect x="736" y="71" width="48" height="48" rx="12"/>
-          <path class="l-tick" d="M750,95 l8,9 l16,-19" fill="none"/>
-        </g>
-
-        <text class="l-cap" x="86" y="168" lang="zh">輸入</text><text class="l-cap" x="86" y="168" lang="en">In</text>
-        <text class="l-cap" x="600" y="168" lang="zh">你決定哪幾步要人看</text><text class="l-cap" x="600" y="168" lang="en">You choose which steps need a human</text>
-      </svg>
-    </div>
-    <ul class="tile-bullets">
-      <li><span lang="zh">Claude / OpenAI / 開源模型，依成本與資料敏感度選型</span><span lang="en">Claude / OpenAI / open models, chosen by cost and data sensitivity</span></li>
-      <li><span lang="zh">RAG 知識庫、MCP 工具串接、人工審核節點</span><span lang="en">RAG knowledge bases, MCP tool integration, human‑in‑the‑loop</span></li>
-      <li><span lang="zh">客服、內部問答、報表產生、資料擷取 Agent</span><span lang="en">Support, internal Q&amp;A, reporting and data‑extraction agents</span></li>
-    </ul>
-  </article>
-
-  <div class="tile-grid">
-    <article class="tile tile-light tile-half">
-      <div class="tile-copy">
-        <h3 class="tile-headline"><span lang="zh">AI 商業落地</span><span lang="en">AI Business Integration</span></h3>
-        <p class="tile-sub">
-          <span lang="zh">從「想用 AI」到「AI 在賺錢」。找對場景、算清 ROI、做到上線。</span>
-          <span lang="en">From "we should use AI" to AI that pays for itself. Right use case, clear ROI, shipped.</span>
-        </p>
-        <div class="cta-row">
-          <a href="#process" class="link-cta"><span lang="zh">了解流程</span><span lang="en">Learn more</span></a>
-        </div>
-      </div>
-      <div class="tile-art tile-art-steps">
-        <svg class="steps-viz" viewBox="0 0 460 96" role="img"
-             aria-label="The order of the work: use-case audit, then a proof of concept, then production, then payback.">
-          <line class="sv-rail" x1="30" y1="34" x2="430" y2="34"/>
-          <circle class="sv-dot" cx="30"  cy="34" r="7"/>
-          <circle class="sv-dot" cx="163" cy="34" r="7"/>
-          <circle class="sv-dot" cx="296" cy="34" r="7"/>
-          <circle class="sv-dot sv-dot-end" cx="430" cy="34" r="9"/>
-          <text class="sv-t" x="30" y="66" lang="zh">場景盤點</text><text class="sv-t" x="30" y="66" lang="en">Audit</text>
-          <text class="sv-t" x="163" y="66" lang="zh">POC</text><text class="sv-t" x="163" y="66" lang="en">POC</text>
-          <text class="sv-t" x="296" y="66" lang="zh">上線</text><text class="sv-t" x="296" y="66" lang="en">Production</text>
-          <text class="sv-t" x="430" y="66" lang="zh">回收</text><text class="sv-t" x="430" y="66" lang="en">Payback</text>
-        </svg>
-      </div>
-    </article>
-
-    <article class="tile tile-gray tile-half">
-      <div class="tile-copy">
-        <h3 class="tile-headline"><span lang="zh">數據儀表板</span><span lang="en">Dashboards &amp; BI</span></h3>
-        <p class="tile-sub">
-          <span lang="zh">老闆想看的數字，一頁看完。Power BI、Tableau、Dynamics 365。</span>
-          <span lang="en">The numbers leadership actually wants, on one page. Power BI, Tableau, Dynamics 365.</span>
-        </p>
-        <div class="cta-row">
-          <a href="#experience" class="link-cta"><span lang="zh">看經歷</span><span lang="en">See experience</span></a>
-        </div>
-      </div>
-      <div class="tile-art tile-art-dash" aria-hidden="true">
-        <img src="assets/img/dashboard2.png" alt="" loading="lazy">
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ───────── Results gallery ───────── -->
-<section class="gallery-section" id="results">
-  <div class="section-head">
-    <h2 class="section-title"><span lang="zh">數字會說話。</span><span lang="en">Results that show up in the numbers.</span></h2>
-  </div>
-  <div class="gallery" tabindex="0" aria-label="Results">
-    <div class="gallery-track">
-      <article class="gcard gcard-blue">
-        <p class="gcard-kicker">Freedom Concepts · Power Automate</p>
-        <svg class="gcard-viz" viewBox="0 0 140 60" role="img" aria-label="Daily Dataverse requests before and after">
-          <text x="0" y="9" font-size="8" fill="rgba(255,255,255,.72)">before</text>
-          <rect x="0" y="14" width="140" height="12" rx="6" fill="rgba(255,255,255,.32)"/>
-          <text x="0" y="43" font-size="8" fill="rgba(255,255,255,.72)">after</text>
-          <rect x="0" y="48" width="26" height="12" rx="6" fill="#fff"/>
-        </svg>
-        <p class="gcard-number">80,000<span>+</span></p>
-        <p class="gcard-text"><span lang="zh">每日 Dataverse 請求量減少，零資料遺失。</span><span lang="en">Fewer Dataverse requests per day, zero data loss.</span></p>
-      </article>
-      <article class="gcard gcard-green">
-        <p class="gcard-kicker">Grand River · Algo trading</p>
-        <svg class="gcard-viz" viewBox="0 0 140 60" role="img" aria-label="Portfolio return trending up about 17 percent">
-          <polyline points="2,52 26,45 50,47 74,32 98,26 128,8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="128" cy="8" r="4.5" fill="#fff"/>
-          <line x1="0" y1="58" x2="140" y2="58" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
-        </svg>
-        <p class="gcard-number">17<span>%</span></p>
-        <p class="gcard-text"><span lang="zh">演算法交易策略帶來的報酬提升，並改善風險調整指標。</span><span lang="en">Return uplift from algorithmic strategies, with better risk‑adjusted metrics.</span></p>
-      </article>
-      <article class="gcard gcard-purple">
-        <p class="gcard-kicker">Outlier · AI QA</p>
-        <svg class="gcard-viz" viewBox="0 0 140 60" role="img" aria-label="Automated test pass rate improving to 23 percent higher accuracy">
-          <rect x="2" y="34" width="18" height="22" rx="3" fill="rgba(255,255,255,.32)"/>
-          <rect x="26" y="28" width="18" height="28" rx="3" fill="rgba(255,255,255,.32)"/>
-          <rect x="50" y="30" width="18" height="26" rx="3" fill="rgba(255,255,255,.32)"/>
-          <rect x="74" y="18" width="18" height="38" rx="3" fill="#fff"/>
-          <rect x="98" y="10" width="18" height="46" rx="3" fill="#fff"/>
-          <rect x="122" y="4" width="16" height="52" rx="3" fill="#fff"/>
-        </svg>
-        <p class="gcard-number">23<span>%</span></p>
-        <p class="gcard-text"><span lang="zh">自動化測試框架讓客戶系統準確度提升。</span><span lang="en">Client system accuracy improved through automated test frameworks.</span></p>
-      </article>
-      <article class="gcard gcard-dark">
-        <p class="gcard-kicker">POWER AI · UWinnipeg PACE</p>
-        <svg class="gcard-viz" viewBox="0 0 140 60" role="img" aria-label="Agent routing a question to three data tools">
-          <line x1="26" y1="30" x2="70" y2="12" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
-          <line x1="26" y1="30" x2="70" y2="30" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
-          <line x1="26" y1="30" x2="70" y2="48" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
-          <circle cx="18" cy="30" r="9" fill="#fff"/>
-          <circle cx="80" cy="12" r="6" fill="rgba(255,255,255,.55)"/>
-          <circle cx="80" cy="30" r="6" fill="rgba(255,255,255,.55)"/>
-          <circle cx="80" cy="48" r="6" fill="rgba(255,255,255,.55)"/>
-          <text x="94" y="15" font-size="8" fill="rgba(255,255,255,.8)">search</text>
-          <text x="94" y="33" font-size="8" fill="rgba(255,255,255,.8)">compare</text>
-          <text x="94" y="51" font-size="8" fill="rgba(255,255,255,.8)">chat</text>
-        </svg>
-        <p class="gcard-number gcard-number-sm">NLP<span> + ML</span></p>
-        <p class="gcard-text"><span lang="zh">整合比價工具與對話式助理的線上購物助手。</span><span lang="en">Online shopping assistant combining comparison tools with a conversational agent.</span></p>
-      </article>
-    </div>
-  </div>
-  <div class="gallery-controls" aria-hidden="true">
-    <button class="gallery-btn" data-scroll="-1">‹</button>
-    <button class="gallery-btn" data-scroll="1">›</button>
-  </div>
-</section>
-
-<!-- ───────── Process ───────── -->
-<section class="process-section" id="process">
-  <div class="section-head">
-    <h2 class="section-title"><span lang="zh">四步，從問題到上線。</span><span lang="en">Four steps from problem to production.</span></h2>
-    <p class="section-sub"><span lang="zh">每一步都有明確交付物。你隨時知道錢花在哪裡。</span><span lang="en">Every step has a concrete deliverable. You always know where the money goes.</span></p>
-  </div>
-  <ol class="steps">
-    <li class="step">
-      <span class="step-num">01</span>
-      <h3><span lang="zh">診斷</span><span lang="en">Diagnose</span></h3>
-      <p><span lang="zh">30 分鐘免費諮詢 + 流程盤點。找出最花時間、最容易出錯的環節。</span><span lang="en">Free 30‑minute call plus a process audit. We find what eats the most time and breaks most often.</span></p>
-      <p class="step-deliv"><span lang="zh">交付：流程地圖、優先順序清單</span><span lang="en">Deliverable: process map, priority list</span></p>
-    </li>
-    <li class="step">
-      <span class="step-num">02</span>
-      <h3><span lang="zh">提案</span><span lang="en">Propose</span></h3>
-      <p><span lang="zh">範圍先講清楚，一起估算可能的回收。計價方式（專案制或時數制）可依需求討論。</span><span lang="en">We agree the scope first and estimate the payback together. How it's priced — per project or per hour — is something we work out to fit the job.</span></p>
-      <p class="step-deliv"><span lang="zh">交付：方案書、架構圖、時程與報價</span><span lang="en">Deliverable: proposal, architecture, timeline and quote</span></p>
-    </li>
-    <li class="step">
-      <span class="step-num">03</span>
-      <h3><span lang="zh">建置</span><span lang="en">Build</span></h3>
-      <p><span lang="zh">小步快跑，每週示範。先做能立刻省時間的部分。</span><span lang="en">Short iterations, weekly demos. We ship the time‑saving parts first.</span></p>
-      <p class="step-deliv"><span lang="zh">交付：可運作的系統、測試紀錄</span><span lang="en">Deliverable: working system, test log</span></p>
-    </li>
-    <li class="step">
-      <span class="step-num">04</span>
-      <h3><span lang="zh">交接與維運</span><span lang="en">Hand over &amp; maintain</span></h3>
-      <p><span lang="zh">文件、教育訓練、監控告警。目標是你的團隊能自己接手；後續維運與支援方式可以另外討論。</span><span lang="en">Docs, training, monitoring and alerts. The goal is that your team can run it themselves; ongoing support is something we can arrange separately if you want it.</span></p>
-      <p class="step-deliv"><span lang="zh">交付：操作手冊、教育訓練、交接說明</span><span lang="en">Deliverable: runbook, training, handover notes</span></p>
-    </li>
-  </ol>
-</section>
-
-<!-- ───────── Stack ───────── -->
-<section class="stack-section" id="stack">
-  <div class="section-head">
-    <h2 class="section-title"><span lang="zh">用你已經在用的工具。</span><span lang="en">Built on the tools you already use.</span></h2>
-    <p class="section-sub"><span lang="zh">不強迫換系統。先讓現有系統彼此說話。</span><span lang="en">No forced migrations. First we make your existing systems talk to each other.</span></p>
-  </div>
-  <div class="stack-grid">
-    <div class="stack-col">
-      <h4><span lang="zh">自動化</span><span lang="en">Automation</span></h4>
-      <ul><li>Microsoft Power Automate</li><li>n8n · Make · Zapier</li><li>Apache Airflow</li><li>Apache Kafka</li><li>Python ETL</li></ul>
-    </div>
-    <div class="stack-col">
-      <h4>AI</h4>
-      <ul><li>Claude · OpenAI</li><li>RAG · Vector DB</li><li>MCP tool integration</li><li>Scikit‑Learn · Pandas · NumPy</li><li>NLP pipelines</li></ul>
-    </div>
-    <div class="stack-col">
-      <h4><span lang="zh">數據與雲端</span><span lang="en">Data &amp; Cloud</span></h4>
-      <ul><li>Snowflake</li><li>Google Cloud Platform</li><li>Apache Spark · Hadoop</li><li>SQL</li><li>Tableau · Power BI</li></ul>
-    </div>
-    <div class="stack-col">
-      <h4><span lang="zh">企業系統</span><span lang="en">Business Systems</span></h4>
-      <ul><li>Microsoft Dynamics 365</li><li>Dataverse · SharePoint</li><li>CRM · ERP</li><li>JIRA · Airtable · Slack</li><li>Bloomberg · TradingView</li></ul>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── Experience ───────── -->
-<section class="exp-section" id="experience">
-  <div class="section-head">
-    <h2 class="section-title"><span lang="zh">經歷</span><span lang="en">Experience</span></h2>
-  </div>
-  <div class="exp-list">
-    <article class="exp">
-      <img class="exp-logo" src="assets/img/freedom_concepts_inc__logo.jpg" alt="Freedom Concepts Inc." loading="lazy">
-      <div class="exp-body">
-        <h3>Digital Solutions Lead <span class="exp-co">· Freedom Concepts Inc.</span></h3>
-        <p class="exp-date">May 2025 – <span lang="zh">至今</span><span lang="en">Present</span> · Winnipeg, Canada</p>
-        <p><span lang="zh">負責全公司數位系統的設計、導入與優化：CRM、ERP、雲端方案。以 Power Automate 自動化業務流程，整併邏輯並加入內部過濾，將 Dataverse 每日請求量減少超過 80,000 次且零資料遺失。設計並維護 Dynamics 365 客製儀表板與檢視，處理 SharePoint 與 CRM 效能問題，並與各部門主管協作蒐集需求、提供訓練。</span><span lang="en">Own the design, implementation and optimisation of digital systems across the organisation: CRM, ERP and cloud solutions. Automated business processes with Power Automate, consolidating logic and adding internal filtering to cut daily Dataverse request volume by over 80,000 with zero data loss. Design and maintain custom Dynamics 365 dashboards and views, troubleshoot SharePoint and CRM performance, and work with department heads on requirements and training.</span></p>
-      </div>
-    </article>
-    <article class="exp">
-      <img class="exp-logo" src="assets/img/GR.png" alt="Grand River Corporation" loading="lazy">
-      <div class="exp-body">
-        <h3>Quantitative Automation Developer <span class="exp-co">· Grand River Corporation</span></h3>
-        <p class="exp-date">Jul 2020 – <span lang="zh">至今</span><span lang="en">Present</span></p>
-        <p><span lang="zh">建立財務模型與時間序列分析，以 Python 自動化交易工作流程。設計並實作演算法交易策略，報酬提升約 17% 並改善風險調整指標。以 Tableau、Power BI 建置決策儀表板，並使用 TradingView、Thinkorswim 進行衍生性商品交易。</span><span lang="en">Built financial models and time‑series analysis, and automated trading workflows in Python. Designed and implemented algorithmic strategies delivering roughly a 17% return uplift and better risk‑adjusted metrics. Built leadership dashboards in Tableau and Power BI, and traded derivatives via TradingView and Thinkorswim.</span></p>
-      </div>
-    </article>
-    <article class="exp">
-      <img class="exp-logo" src="assets/img/outlier.png" alt="Outlier" loading="lazy">
-      <div class="exp-body">
-        <h3>Data Analyst <span class="exp-co">· Outlier</span></h3>
-        <p class="exp-date">Nov 2024 – <span lang="zh">至今</span><span lang="en">Present</span></p>
-        <p><span lang="zh">進行數據驅動分析並開發自動化測試框架，讓客戶系統準確度提升 23%。監控系統效能指標、找出模式，並與跨功能團隊合作排除 AI 模型效能問題。</span><span lang="en">Data‑driven analysis and automated testing frameworks that improved client system accuracy by 23%. Monitor performance metrics, surface patterns, and work with cross‑functional teams to troubleshoot AI model performance.</span></p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ───────── Contact ───────── -->
-<section class="contact-section" id="contact">
-  <h2 class="headline-hero"><span lang="zh">聊聊你的流程。</span><span lang="en">Let's talk about your workflow.</span></h2>
-  <p class="subhead"><span lang="zh">30 分鐘免費諮詢。告訴我最花時間的那件事，我告訴你能不能自動化、大概多少錢。</span><span lang="en">Free 30‑minute call. Tell me the one task that eats your week; I'll tell you if it can be automated and roughly what it costs.</span></p>
-  <div class="cta-row cta-buttons">
-    <a class="button" href="mailto:yenchiwang.btmc@gmail.com?subject=%E8%87%AA%E5%8B%95%E5%8C%96%20%2F%20AI%20%E5%B0%88%E6%A1%88%E8%A9%A2%E5%95%8F"><span lang="zh">寄信給我</span><span lang="en">Email me</span></a>
-    <a class="button button-secondary" href="https://www.linkedin.com/in/louis-blanc-99aab8381/" target="_blank" rel="noopener"><span lang="zh">LinkedIn 私訊</span><span lang="en">Message on LinkedIn</span></a>
-  </div>
-  <p class="contact-email"><a href="mailto:yenchiwang.btmc@gmail.com">yenchiwang.btmc@gmail.com</a></p>
-  <p class="contact-note"><span lang="zh">接受遠端合作 · 中文 / 英文 · 加拿大 Winnipeg（CST）</span><span lang="en">Remote‑friendly · Mandarin / English · Winnipeg, Canada (CST)</span></p>
-</section>
+  </section>
 
 </main>
-
-<!-- ───────── Footer ───────── -->
-<footer class="footer">
-  <div class="footer-content">
-    <div class="footer-cols">
-      <div class="footer-col">
-        <h5><span lang="zh">服務</span><span lang="en">Services</span></h5>
-        <ul>
-          <li><a href="#services"><span lang="zh">流程與數據自動化</span><span lang="en">Process &amp; Data Automation</span></a></li>
-          <li><a href="#services"><span lang="zh">AI Agent 建置</span><span lang="en">AI Agent Setup</span></a></li>
-          <li><a href="#services"><span lang="zh">AI 商業落地</span><span lang="en">AI Business Integration</span></a></li>
-          <li><a href="#services"><span lang="zh">數據儀表板</span><span lang="en">Dashboards &amp; BI</span></a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5><span lang="zh">合作</span><span lang="en">Working together</span></h5>
-        <ul>
-          <li><a href="#process"><span lang="zh">合作流程</span><span lang="en">How it works</span></a></li>
-          <li><a href="#results"><span lang="zh">成果</span><span lang="en">Results</span></a></li>
-          <li><a href="#stack"><span lang="zh">技術</span><span lang="en">Stack</span></a></li>
-          <li><a href="#contact"><span lang="zh">預約諮詢</span><span lang="en">Book a call</span></a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5><span lang="zh">關於</span><span lang="en">About</span></h5>
-        <ul>
-          <li><a href="#experience"><span lang="zh">經歷</span><span lang="en">Experience</span></a></li>
-          <li><a href="#about"><span lang="zh">學歷與證照</span><span lang="en">Education &amp; certifications</span></a></li>
-          <li><a href="https://github.com/YenchiSomnambule/Data_Analyst_Portfolio" target="_blank" rel="noopener"><span lang="zh">數據分析作品集</span><span lang="en">Data analyst portfolio</span></a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5><span lang="zh">連結</span><span lang="en">Links</span></h5>
-        <ul>
-          <li><a href="mailto:yenchiwang.btmc@gmail.com">Email</a></li>
-          <li><a href="https://www.linkedin.com/in/louis-blanc-99aab8381/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/YenchiSomnambule" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <p class="footer-copyright">Copyright © <span id="year">2026</span> Louis Blanc (Yenchi). <span lang="zh">保留所有權利。</span><span lang="en">All rights reserved.</span></p>
-      <ul class="footer-legal-links">
-        <li><a href="#top"><span lang="zh">回到頂端</span><span lang="en">Back to top</span></a></li>
-        <li><button type="button" class="lang-btn-footer" data-set-lang="zh">繁體中文</button></li>
-        <li><button type="button" class="lang-btn-footer" data-set-lang="en">English</button></li>
-      </ul>
-      <p class="footer-region">Canada</p>
-    </div>
-  </div>
-</footer>
-
-<script src="assets/js/main.js"></script>
+<footer>Louis (Yenchi) Blanc · Calgary, AB</footer>
 </body>
 </html>

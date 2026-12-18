@@ -1,0 +1,16 @@
+{
+  // Cloudflare Workers serves this repository as a static site (Workers Static Assets).
+  // Every push to main is built and deployed by Workers Builds; the Worker in the
+  // Cloudflare dashboard must keep this exact name.
+  "name": "louis-cv",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // the CV is one HTML file and one PDF in the repository root; .assetsignore keeps the rest private
+    "directory": "."
+  },
+  // louis.maplecalcs.org is a Custom Domain of this Worker. The maplecalcs.org zone must be in
+  // the same Cloudflare account as the Worker. Keeping it here means every deploy keeps it attached.
+  "routes": [
+    { "pattern": "louis.maplecalcs.org", "custom_domain": true }
+  ]
+}

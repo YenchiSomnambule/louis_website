@@ -1,18 +1,18 @@
-# Louis Blanc — Personal Site
+# Louis Blanc: CV
 
-Apple.com‑style single‑page site for process/data automation, AI agent setup and AI business integration consulting.
+One page and one PDF, for recruiters. Lives at https://louis.maplecalcs.org.
 
-- `index.html` — all content (繁中 / EN, toggle in nav; choice saved in `localStorage`)
-- `assets/css/style.css` — apple.com design tokens (SF Pro stack, `#1d1d1f` / `#f5f5f7` / `#0066cc`, 48px blurred nav, 980px pill buttons)
-- `assets/js/main.js` — language toggle, mobile menu, gallery arrows, scroll reveal
-- `assets/img/` — photo, logos, project screenshots
+- `index.html`: the CV. All styles are inside the file; there is no build step.
+- `Louis-Blanc-Resume.pdf`: the same content as a 2-page Letter PDF. It is made by printing `index.html` to PDF (the print styles are in the file), so regenerate it after every edit to the page.
+- `wrangler.jsonc`: Cloudflare Workers config. Every push to `main` deploys the site and keeps `louis.maplecalcs.org` attached.
 
-## Deploy (GitHub Pages)
+## Rules for the content
 
-Settings → Pages → Source: **Deploy from a branch** → branch `main`, folder `/ (root)`.
-No build step; plain static files.
+- Facts follow Louis's LinkedIn profile (titles, dates, employment type). Change LinkedIn and this page together.
+- This page is separate from the company site (blancautomata.com) on purpose: no "hire my company" pitch here, and no CV there.
+- `<meta name="robots" content="noindex">` keeps the page out of search engines while it is a draft. Remove that line once the CV is in use.
+- No email address is on the page yet. Add a personal one, not the company one.
 
-## Edit content
+## History
 
-Every piece of copy exists twice: `<span lang="zh">…</span><span lang="en">…</span>`.
-Edit both when changing text. Contact buttons live in the `#contact` section.
+The earlier consultant site that used to be in this repository is kept on the branch `archive/consultant-site`.
